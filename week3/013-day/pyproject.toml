@@ -1,0 +1,25 @@
+[project]
+name = "013-day"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Yuvaan1182", email = "hw9044@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "groq>=1.7.0",
+    "numpy>=2.6.0",
+    "python-dotenv>=1.2.5",
+    "sentence-transformers>=6.3.0",
+]
+
+[project.scripts]
+013-day = "_013_day:main"
+
+[tool.uv.build-backend]
+module-name = "_013_day"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
